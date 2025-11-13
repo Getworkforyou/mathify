@@ -63,3 +63,18 @@ typings/
 
 /typeset/*-baked.*html
 /typeset/tests/*.output.*html
+
+# Swift
+.DS_Store
+.build/
+/.swiftpm
+/Packages
+/*.xcodeproj
+xcuserdata/
+DerivedData/
+.swiftpm/config/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+Package.resolved
+
+# Backup files
+*.old.md
